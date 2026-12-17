@@ -28,11 +28,9 @@ The repository is organised into separate components to keep the application mai
 kenthackit/
 ├── frontend/       # Frontend application
 ├── backend/        # Backend application
-├── raspberry-pi/   # Hardware integration (if applicable)
+├── raspberrypi/   # Hardware integration (if applicable)
 └── README.md
 ```
-
-*Note: Adjust the directory names above to match the actual repository structure.*
 
 ## Features
 
@@ -123,4 +121,4 @@ Developed collaboratively as part of KentHackIt 2026.
 
 ## Licence
 
-No licence has currently been specified. All rights reserved unless a licence is added to this repository.
+Apache License
